@@ -27,7 +27,7 @@ maturin develop --release
 Pre-built wheels are available for common platforms:
 
 ```bash
-pip install winpdb_rs
+pip install winpdb-rs
 ```
 
 ## Usage
@@ -153,7 +153,7 @@ maturin build --release
 
 ## License
 
-Dual-licensed under MIT or Apache-2.0, at your option.
+MIT 
 
 ## Credits
 
