@@ -12,3 +12,6 @@ license = { text = "MIT" }
 [tool.maturin]
 features = ["pyo3/extension-module"]
 module-name = "winpdb_rs"
+
+[project.urls]
+Homepage = "https://github.com/forentfraps/winpdb-rs"
